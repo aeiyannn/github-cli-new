@@ -1,0 +1,56 @@
+:root {
+    font-size: 50px;
+    height: 100%;
+}
+html , body {
+height: 100%;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.parent-container {
+    color: green;
+    font-size: 100px;
+}
+.child1 , .child2 {
+    font-size: 2rem ;
+}
+h1 {
+    color: red;
+    font-size: 4rem;
+}
+
+.box {
+    background-color: aquamarine;
+    width: 50%;
+    height: 50%;
+}
+.child {
+    background-color: brown;
+    height: 80vh;
+    width: 100vw;
+}
+
+.head-container {
+     background-color: black;
+    color: white;
+    height: 60px;
+}
+nav {
+    width: max-content;
+    margin: 0 auto;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    
+}
+
+.main-container {
+    height: calc(100vh - 120px);
+}
+
